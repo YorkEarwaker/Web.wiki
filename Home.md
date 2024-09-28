@@ -19,7 +19,7 @@ Libs - client side, used with web frameworks but not themselves web frameworks
 
 Libs - server side
 * Next.js, JavaScript, server side, 
-* ~ & ! & ¬, Django, Python, MVT, ORM is an anit pattern!, 
+* ~ & ! & ¬, Django, Python, MVT, ORM is an anti pattern!, 
 
 References
 
