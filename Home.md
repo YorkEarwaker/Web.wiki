@@ -1,6 +1,8 @@
 Welcome to the Web wiki!
 
-Things about presentation and interaction layers.
+Things about presentation layer and interaction layers to begin with.
+
+W3C related things of other layers are covered in Data repository for example.
 
 <todo: split some of these things out later
 
