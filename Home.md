@@ -13,7 +13,7 @@ Libs
 
 References
 * Imperative Programming, WP
-* Delaritive Programming, WP
+* Declarative Programming, WP
 
 
 
